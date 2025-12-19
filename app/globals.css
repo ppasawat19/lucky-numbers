@@ -1,5 +1,3 @@
 /* ไฟล์สำหรับ import Tailwaind CSS ใช้ uitlty classes ในการจัด styling */
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+ 
+@import "tailwindcss";

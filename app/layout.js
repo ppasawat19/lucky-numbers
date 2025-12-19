@@ -1,5 +1,5 @@
 // import CSS ที่มี Tailwind 
-import './globals.css'
+import './globals.css';
 
 //ตั้งค่า metadata สำหรับ seo
 export const metadata = {
